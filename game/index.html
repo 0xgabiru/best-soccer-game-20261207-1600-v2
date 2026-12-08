@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENJA DERBY II — Make the best soccer game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0a1222;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    max-width: 100vw;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #2b8f3d;
+  }
+  #hint {
+    color: #9fb4d8;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px 0 0;
+    margin: 0;
+  }
+  #hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="hint"><b>SENJA DERBY II</b> — WASD / Arrows to move &middot; hold SPACE or mouse to charge a shot, release to fire &middot; X to pass &middot; SHIFT to sprint &middot; 1 Quick Match &middot; 2 Penalty Shootout &middot; M mute &middot; R title screen</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
